@@ -63,7 +63,8 @@ def agent(task, max_steps=10):
                 result = f"ERROR: {error}"
         print(f"step {step}: {json.dumps(call)}")
         messages.append({"role": "user", "content": "RESULT:\n" + result})
-    print("gave up after", max_steps, "steps")
+    final = subprocess.run(CHECK, shell=True, cwd=ROOT, capture_output=True).returncode   # out of steps: check anyway
+    print("ran out of steps. Harness final check:", "PASS" if final == 0 else "STILL FAILING")
     return False
 
 if __name__ == "__main__":

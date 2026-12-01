@@ -23,7 +23,19 @@ python agent.py
 ```
 
 It reads the test, reads the code, replaces one line, and the harness confirms the
-tests pass. On my machine: 8 steps, 53 seconds. Your time will differ.
+tests pass. On my machine: 8 steps, 53 seconds.
+
+**Your run will not be identical, and that is normal.** A small model is sensitive to
+tiny things, even the name of the folder you put it in. I ran this exact file from
+6 different folders:
+
+- 6 out of 6 times it fixed the bug and the tests passed.
+- 3 out of 6 times it finished cleanly in 8 steps and said "done".
+- 3 out of 6 times it fixed the bug, kept re-reading files, and ran out of its 10 steps.
+
+So when it runs out of steps, the harness checks one last time and prints the truth:
+`ran out of steps. Harness final check: PASS`. That last check is the whole lesson of
+the video: we never trust what the agent says, we check.
 
 The agent really edits `shop/cart.py`. To get the bug back:
 
@@ -49,8 +61,8 @@ Then 2, 3, 4, 5 and 6. Each run starts from a fresh copy of the broken shop
 | 5 | The harness reads the exit code instead. | Caught a false "done" 3 times. Still could not fix the bug. |
 | 6 | Numbered lines and a `replace_line` tool. | Fixed in 8 steps. Verified by exit code. |
 
-My complete logs are in `logs/`. Runs use temperature 0 and a fixed seed, so on the
-same model file you should see the same story. The seconds in the video (92, 125,
+My complete logs are in `logs/`. Runs use temperature 0 and a fixed seed, so each run repeats exactly in the same
+folder on the same machine. On your machine the steps can differ. The seconds in the video (92, 125,
 44, 45, 113, 52) are from my first recorded runs. The logs here are a second
 recording with identical steps, and each is a second or two faster.
 
@@ -58,7 +70,7 @@ recording with identical steps, and each is a second or two faster.
 
 | File | What it is |
 |---|---|
-| `agent.py` | The final agent. 58 lines of code. |
+| `agent.py` | The final agent. 58 lines of code in the video, 59 here: one extra line does a last check when it runs out of steps. |
 | `agent_v1.py` | The bare first version we type in chapter 2. |
 | `stages.py` | All six versions in one file, picked by number. |
 | `shop/` | The tiny shop: `cart.py` has the bug, `test_cart.py` catches it. |
