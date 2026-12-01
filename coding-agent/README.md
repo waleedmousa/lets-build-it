@@ -1,9 +1,20 @@
-# Build Your Own Coding Agent From Scratch
+# How AI Agents Actually Work: Build One in 59 Lines
 
 Runtime Lab #1 from Runtime Explained. A working coding agent in one Python file:
 a model, three tools, a loop, and a harness that checks the work.
 
 It runs on a laptop. No cloud account, no API key.
+
+## The six ideas, and where each one lives in the code
+
+| # | Idea | In one line | Where to look in `agent.py` |
+|---|---|---|---|
+| 1 | A model only writes text | Text in, text out. It cannot touch your files. | `llm = Llama(...)` |
+| 2 | Tool calling | The model writes a request. Our code does the action. | `read_file`, `run_command`, `replace_line` |
+| 3 | The agent loop | Ask, act, report, repeat. The conversation so far is the context. | `for step in range(...)` and `messages` |
+| 4 | The system prompt | Role and rules, in words. What truly matters goes in code, as a guardrail. | `SYSTEM`, and `if "test" in path:` |
+| 5 | Verification | Never trust the self-report. Check with a fact. | `check.returncode == 0` |
+| 6 | Tool design | If the agent keeps failing, look at the tool first. | numbered lines and `replace_line` |
 
 ## Set up (about 5 minutes, mostly the download)
 
@@ -70,7 +81,7 @@ recording with identical steps, and each is a second or two faster.
 
 | File | What it is |
 |---|---|
-| `agent.py` | The final agent. 58 lines of code in the video, 59 here: one extra line does a last check when it runs out of steps. |
+| `agent.py` | The final agent. 59 lines of code. |
 | `agent_v1.py` | The bare first version we type in chapter 2. |
 | `stages.py` | All six versions in one file, picked by number. |
 | `shop/` | The tiny shop: `cart.py` has the bug, `test_cart.py` catches it. |
