@@ -1,4 +1,4 @@
-# How AI Agents Actually Work: Build One in 59 Lines
+# How AI Agents Actually Work: Build One From Scratch
 
 Runtime Lab #1 from Runtime Explained. A working coding agent in one Python file:
 a model, three tools, a loop, and a harness that checks the work.
@@ -13,7 +13,7 @@ It runs on a laptop. No cloud account, no API key.
 | 2 | Tool calling | The model writes a request. Our code does the action. | `read_file`, `run_command`, `replace_line` |
 | 3 | The agent loop | Ask, act, report, repeat. The conversation so far is the context. | `for step in range(...)` and `messages` |
 | 4 | The system prompt | Role and rules, in words. What truly matters goes in code, as a guardrail. | `SYSTEM`, and `if "test" in path:` |
-| 5 | Verification | Never trust the self-report. Check with a fact. | `check.returncode == 0` |
+| 5 | Verification | Never trust the self-report. Check with a fact. | `check()` and `result.returncode == 0` |
 | 6 | Tool design | If the agent keeps failing, look at the tool first. | numbered lines and `replace_line` |
 
 ## Set up (about 5 minutes, mostly the download)
@@ -99,14 +99,44 @@ test_no_discount(); test_ten_percent(); print("ALL TESTS PASS")
 So the words appear inside the error message. The fix is to trust the exit code:
 0 means it worked, anything else means it did not.
 
+## What the checks prove, and what they do not
+
+- **The guardrail** (`if "test" in path`) only guards the `replace_line` tool. On its own
+  that is not enough: `run_command` can run anything, including a command that rewrites
+  the tests.
+- **So the harness keeps its own copy of the tests.** It reads `test_cart.py` once, before
+  the agent starts, and puts that copy back before every check. A reviewer found this gap
+  in the first published version (a command could rewrite the tests and get exit code 0
+  with the bug still there). It is closed in `agent.py` now.
+- **Exit code 0 means one thing: our test process passed.** It does not prove the agent
+  could not cheat in some other way, for example by writing code that only handles the
+  exact numbers in the tests. Better tests and a human review are still needed.
+- `stages.py` is kept exactly as it was recorded for the six runs in the video, so its
+  later stages still have the gap. Use `agent.py` as the one to build on.
+
+## Run it in a throwaway box
+
+`cwd="shop"` only sets where commands start. It does not stop a command from reaching
+the rest of your disk. `run_command` runs whatever the model asks for, with your
+permissions. So run this in a container, a virtual machine, or at least under a user
+account that owns nothing you care about.
+
+A `Dockerfile` is included:
+
+```bash
+docker build -t coding-agent .
+docker run --rm -it --network none -v "$PWD/model.gguf:/lab/model.gguf:ro" coding-agent
+```
+
+The container has no network and can only see its own copy of the files. I could not
+build or run this image in the workspace where the video was made (no container engine
+there), so treat it as untested and tell me if it needs a fix.
+
 ## Honest note
 
 This is a small model fixing one tiny bug. Real coding tools use much stronger
-models, safer sandboxes, and far more checks. The parts are the same: a model,
+models, real sandboxes, and far more checks. The parts are the same: a model,
 tools, a loop, and a harness.
-
-`run_command` runs whatever the model asks for on your computer. Run this in a
-folder you do not mind losing.
 
 ## Homework
 

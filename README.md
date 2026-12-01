@@ -22,7 +22,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 
 | Lab | What you build | Folder |
 |---|---|---|
-| #1 How AI agents actually work: build one in 59 lines | A coding agent in one Python file: a model, three tools, a loop and a harness that checks. Plus all six runs from the video, including the ones where it cheats | [`coding-agent/`](coding-agent/) |
+| #1 How AI agents actually work: build one from scratch | A coding agent in one Python file: a model, three tools, a loop and a harness that checks. Plus all six runs from the video, including the ones where it cheats | [`coding-agent/`](coding-agent/) |
 
 ## Off the Sheet
 
