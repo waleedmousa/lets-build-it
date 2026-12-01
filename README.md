@@ -16,6 +16,14 @@ Each episode builds one real thing in under 3 minutes. Every folder here holds t
 | A tiny Shazam (EP 16) | Name a song from 3 noisy seconds in about 50 lines: picture, dots, pairs, vote. Plus every test from the video and a helper for your own WAV files | [`shazam/`](shazam/) |
 | A blockchain you can rob (EP 17) | A working chain in 39 lines with no installs: fingerprints, mining, a check that demands proof of work, and three attempts to cheat it | [`blockchain/`](blockchain/) |
 
+## Runtime Lab
+
+The long videos on the same channel. Each lab is one full build, taught the same way: guess it, run it, break it, rewind it.
+
+| Lab | What you build | Folder |
+|---|---|---|
+| #1 Build your own coding agent from scratch | A coding agent in one Python file: a model, three tools, a loop and a harness that checks. Plus all six runs from the video, including the ones where it cheats | [`coding-agent/`](coding-agent/) |
+
 ## Off the Sheet
 
 A second series on the same channel: one box from a cheat sheet, used for real. The cheat sheet is The Python Line Map.

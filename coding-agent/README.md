@@ -1,6 +1,6 @@
 # Build Your Own Coding Agent From Scratch
 
-Long Build 01 from Runtime Explained. A working coding agent in one Python file:
+Runtime Lab #1 from Runtime Explained. A working coding agent in one Python file:
 a model, three tools, a loop, and a harness that checks the work.
 
 It runs on a laptop. No cloud account, no API key.
