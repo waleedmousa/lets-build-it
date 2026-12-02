@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 9093.21it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (6168 > 1024). Running this sequence through the model will result in indexing errors
+{'n': 1, 'heads': [[1, 10]], 'copy_percent': 94.0, 'normal_text_choices': 47.46}
+{'n': 2, 'heads': [[1, 10], [1, 1]], 'copy_percent': 90.0, 'normal_text_choices': 48.84}
+{'n': 3, 'heads': [[1, 10], [1, 1], [3, 0]], 'copy_percent': 82.9, 'normal_text_choices': 51.14}
+{'n': 4, 'heads': [[1, 10], [1, 1], [3, 0], [0, 3]], 'copy_percent': 75.0, 'normal_text_choices': 54.94}
+{'n': 6, 'heads': [[1, 10], [1, 1], [3, 0], [0, 3], [4, 11], [3, 7]], 'copy_percent': 58.6, 'normal_text_choices': 62.47}
+{'n': 8, 'heads': [[1, 10], [1, 1], [3, 0], [0, 3], [4, 11], [3, 7], [3, 10], [5, 0]], 'copy_percent': 42.4, 'normal_text_choices': 76.49}
+[{'n': 4, 'copy_percent': 97.1, 'normal_text_choices': 48.04}, {'n': 8, 'copy_percent': 96.3, 'normal_text_choices': 49.81}]

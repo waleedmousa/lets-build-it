@@ -23,6 +23,9 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | Lab | What you build | Folder |
 |---|---|---|
 | #1 How AI agents actually work: build one from scratch | A coding agent in one Python file: a model, three tools, a loop and a harness that checks. Plus all six runs from the video, including the ones where it cheats | [`coding-agent/`](coding-agent/) |
+| #3 Build a tiny language model from scratch | Six models on one public-domain book, from "knows nothing" to a small transformer, each scored the same way. Tokens, next-token prediction, loss, training, attention, temperature | [`tiny-language-model/`](tiny-language-model/) |
+| #4 This AI is 99.83% accurate. It catches zero fraud | A useless fraud detector, a working one, and the five ideas that tell them apart: class imbalance, the confusion matrix, precision and recall, the threshold, cost | [`fraud-detector/`](fraud-detector/) |
+| #5 I deleted an AI's brain, one piece at a time | GPT-2's 144 attention heads switched off one at a time, a floor at a time, and for good. Ablation, redundancy, specialisation, pruning | [`head-surgery/`](head-surgery/) |
 
 ## Off the Sheet
 

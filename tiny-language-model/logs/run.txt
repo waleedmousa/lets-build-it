@@ -1,0 +1,77 @@
+518,827 characters, 80 different ones
+
+== 0 random: loss 4.382 -> 80.0 choices
+Once upon a time
+
+IKmtJE”m’g]jX1
+39 ]z”H.SRx”A5“]‘r]UdWP c7_“.jU:e,Ds4*ZcZf_K]V((PR1CUO6WPMUo?hkryaZ
+!
+S:e“BR_m7,Uv()3kff6l4SP4“MF6[vVdntLzwQ495‘h-d
+,Z*r35OZW”l;TeO6‘bN3nyd,c_dN2g4bx-92a6JB[()oF(kK!iHiOtW?U5U_5FMXume
+
+
+== 1 letter counts: loss 3.048 -> 21.1 choices
+Once upon a time 
+ohmted
+m’g  reuol   dHeotee eu ererddr eel ohd e,hsrrecn whwbca tdohllsd hoahkreae
+u doerae   tddbaioff lrem h  onv
+dntdnwo  t h-d , tr  
+monlibedunb  nyd,cedludelmnh ash d  oehk eirirt iahl otlduie
+
+
+== 2 counting table: loss 2.347 -> 10.5 choices
+Once upon a time fockes t he the
+sl athe. the as ‘I I br ce wofofe, stheca ‘I bla tho als y. askeyabe!
+Sos ar my Theaiken llen he ang
+dethawa br hed thtr anoond bed ‘boncod, ttlldellit ash ‘Byo ha hirirt ans
+ othed e
+
+
+== 3 learned table: loss 2.351 -> 10.5 choices
+Once upon a time fond s t he the
+sl athe. the as ‘I uter ce wofo e, s then ‘I bla te hels y. ashreabe!
+Sos ar my, d
+aiken llen he angedethawount hed thtr anoond; waloboncod, ttlld: mis ash ‘Byotha hirirt ans
+ othed e
+
+
+== 4 eight-letter window: loss 1.439 -> 4.2 choices
+Once upon a time formas done the
+placed to be fulling bring wife her frock wather thought thoushreable, and all the his fallen he haved that he choss, treak that ealobl com, and drank over them, and cictling
+antiguteled over was tafet let I mourtel, must as he was drink
+they
+had done and have you myich sharry insta
+
+{'step': 0, 'choices': 100.55, 'sample': 'Once upon a time\n\nIK2tJE:m’gJKXT\n3l]]K”H.FRx”A5“]‘r-OddP _7_“.fUCj,Dk-*fcZf_K,V((PK1oUO6WPy:5MhkU;aZ\n!\nS:e“BR_mytUv(43kfffl4SPw“MFR[vVdn'} 1 s
+{'step': 50, 'choices': 11.64, 'sample': 'Once upon a time hocitede th tXe\nsl athe. te ter ‘iseder ce wofofen sareca ‘I blande hepso ho hereabeundoereer y Theaikff llen he a[vede'} 11 s
+{'step': 200, 'choices': 9.52, 'sample': 'Once upon a time fockes the the usl at Hest hin shiseder ce wofo he sthecafig, ca tho als sho haryabe!\nSofree m the\naikff llen he angede'} 37 s
+{'step': 500, 'choices': 5.87, 'sample': 'Once upon a time foull drought’s\nsaid forste take, and had took wents the fightch thoull, and hary\nbeend: ‘Belf the at forly mild anvede'} 146 s
+{'step': 1000, 'choices': 4.48, 'sample': 'Once upon a time formather’s the\nmaiden to be fromied the found went the child--and the spaid his,\nbut asside mother in the will was for'} 231 s
+{'step': 2000, 'choices': 3.91, 'sample': 'Once upon a time form time that\nhe calf to be fromiend?’ ‘Alas!’ said the fight; ‘the look howhere\nbehind it that down for her have vern'} 642 s
+{'step': 5000, 'choices': 3.81, 'sample': 'Once upon a time as must\ncame and lazy Heinel, and went instant on, so that he came to pay home,\nwas una: and so he stood let him and dr'} 1148 s
+
+== 5 tiny transformer: loss 1.340 -> 3.8 choices
+Once upon a time as must
+came and lazy Heinel, and went instant on, so that he came to pay home,
+was una: and so he stood let him and drank, and had there in the wolf
+stood, and granked through what his father’s huntsmen.
+
+They three bed, and said: ‘Pull at all an old silver
+here, and brink up, in the world for you.’ They have dresed to
+drink all the money. Rapunzel went as she drew that they lay took the bed
+brother, they year with sat a spell coosital as if she could carry him
+out of trouble daughter, and too
+
+{
+ "6 temperature": {
+  "0.2": "Once upon a time and said: \u2018It was not think to a great\ncastle white doves the window, and the soldier was sentenced to take him\non the shoe, and the sausage steps stood on the shoe of the water\nand was the streak in the water, and the ",
+  "0.8": "Once upon a time house and cried: \u2018Now we not all the tree!\u2019 The father fell in\ntwo one tail, and screaming at the cook hour of the corner, she was so\nunder the feather bells.\n\nThe wolf knows went big the same straight for the wine had ",
+  "1.5": "Once upon a time\ndoine clothes much to his not.\u2019 \u2018Munder E!\u2019 cried then for of witch; think\nthank I shabbb! at. But pock ran out homewhered up, but she knew bad\nthis, a lock flew ladist, learnemed billent to their hair drew she:\n\n \u2018Lift"
+ },
+ "checks": {
+  "longest_copied_run_in_2000_letters": 21,
+  "words_written": 381,
+  "words_that_exist_in_the_book": 350,
+  "train_choices": 2.66
+ }
+}
