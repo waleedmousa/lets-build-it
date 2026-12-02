@@ -27,6 +27,8 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #4 This AI is 99.83% accurate. It catches zero fraud | A useless fraud detector, a working one, and the five ideas that tell them apart: class imbalance, the confusion matrix, precision and recall, the threshold, cost | [`fraud-detector/`](fraud-detector/) |
 | #5 I deleted an AI's brain, one piece at a time | GPT-2's 144 attention heads switched off one at a time, a floor at a time, and for good. Ablation, redundancy, specialisation, pruning | [`head-surgery/`](head-surgery/) |
 | #6 I tried to rob my own payment system 5 ways | One tiny shop written twice, junior and senior, and five robberies run on both. The trust boundary, idempotency, race conditions, money as whole numbers, signatures. No installs | [`payment-heist/`](payment-heist/) |
+| #7 I fed an AI lies: how many until it believed them? | A small model, 30 easy questions and about 700 answers counted by code. Memory and context, knowledge conflict, framing, why a warning is not a lock, and the check that caught the lies | [`fed-it-lies/`](fed-it-lies/) |
+| #8 I gave an AI agent a (fake) credit card | A shopping agent, a pretend card and ten errands, run again as three guardrails are added. Side effects, guardrails in code, the same order once, a human in the loop, receipts not reports | [`agent-with-a-card/`](agent-with-a-card/) |
 
 ## Off the Sheet
 
