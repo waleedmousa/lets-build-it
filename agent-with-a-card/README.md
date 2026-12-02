@@ -54,7 +54,7 @@ The two errands that still fail at the end are "two AA batteries" and "three cof
 
 ## Read this before you quote the numbers
 
-This is one small model (about 3 billion parameters) and ten errands we wrote ourselves, one run at temperature 0. Your run can differ a little on a different machine, and a bigger model will shop better. The guardrails are the point: they are the same whatever the model.
+This is one small model (about 3 billion parameters) and ten errands we wrote ourselves, one run at temperature 0. Your run can differ a little on a different machine, and a bigger model would probably shop better. The guardrails are the point: they are the same whatever the model.
 
 ## Your turn
 
