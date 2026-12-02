@@ -1,0 +1,132 @@
+{
+ "robbery_1": {
+  "junior": {
+   "cheap": 1,
+   "minus": -12000,
+   "honest": 4000
+  },
+  "senior": {
+   "cheap": 4000,
+   "minus": "refused",
+   "honest": 4000
+  }
+ },
+ "robbery_2": {
+  "junior": {
+   "paid": 4000,
+   "requests": 25,
+   "refunded": 100000,
+   "till": -96000
+  },
+  "senior": {
+   "paid": 4000,
+   "requests": 25,
+   "refunded": 4000,
+   "till": 0
+  }
+ },
+ "robbery_3": {
+  "junior": {
+   "rounds": 1000,
+   "both_went_through": 499,
+   "lamps_taken": 1499,
+   "lamps_paid_for": 1000,
+   "stolen": 1996000,
+   "five_runs": [
+    499,
+    535,
+    490,
+    593,
+    520
+   ],
+   "first_run_while_laptop_was_busy": 18
+  },
+  "senior": {
+   "rounds": 1000,
+   "both_went_through": 0,
+   "lamps_taken": 1000,
+   "lamps_paid_for": 1000,
+   "stolen": 0,
+   "five_runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "robbery_4": {
+  "junior": {
+   "prices_tried": 10000,
+   "prices_wrong": 573,
+   "examples": [
+    [
+     "0.29",
+     28
+    ],
+    [
+     "0.57",
+     56
+    ],
+    [
+     "0.58",
+     57
+    ],
+    [
+     "1.13",
+     112
+    ],
+    [
+     "1.14",
+     113
+    ],
+    [
+     "1.15",
+     114
+    ],
+    [
+     "4.35",
+     434
+    ],
+    [
+     "19.99",
+     1998
+    ]
+   ],
+   "kettle_19_99_becomes": 1998,
+   "million_dimes_as_decimals": "100000.00000133288",
+   "million_dimes_as_cents": 10000000
+  },
+  "senior": {
+   "prices_tried": 10000,
+   "prices_wrong": 0,
+   "examples": [],
+   "kettle_19_99_becomes": 1999,
+   "million_dimes_as_decimals": "100000.00000133288",
+   "million_dimes_as_cents": 10000000
+  }
+ },
+ "robbery_5": {
+  "junior": {
+   "forged_no_signature": "SHIPPED",
+   "forged_100000_guessed_signatures_accepted": 100000,
+   "real_message": "SHIPPED",
+   "real_message_sent_again": "SHIPPED",
+   "real_signature_on_changed_message": "SHIPPED",
+   "signature_length_hex": 64,
+   "real_message_text": "{\"id\": \"message-78\", \"order\": 78, \"status\": \"paid\"}",
+   "real_signature": "309489975d880285efc8dce23dc7e73daa83780e12be59b771e0e8bfb4df7ee7"
+  },
+  "senior": {
+   "forged_no_signature": "REFUSED",
+   "forged_100000_guessed_signatures_accepted": 0,
+   "real_message": "SHIPPED",
+   "real_message_sent_again": "ALREADY HANDLED",
+   "real_signature_on_changed_message": "REFUSED",
+   "signature_length_hex": 64,
+   "real_message_text": "{\"id\": \"message-78\", \"order\": 78, \"status\": \"paid\"}",
+   "real_signature": "309489975d880285efc8dce23dc7e73daa83780e12be59b771e0e8bfb4df7ee7"
+  }
+ }
+}

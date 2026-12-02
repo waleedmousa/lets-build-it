@@ -1,0 +1,6 @@
+The very first run of robbery 3, made while the same laptop was busy running another job (a language model) on both cores.
+Same code, same machine, same 1,000 rounds:
+
+ROBBERY 3
+  junior: {'rounds': 1000, 'both_went_through': 18, 'lamps_taken': 1018, 'lamps_paid_for': 1000, 'stolen': 72000}
+  senior: {'rounds': 1000, 'both_went_through': 0, 'lamps_taken': 1000, 'lamps_paid_for': 1000, 'stolen': 0}

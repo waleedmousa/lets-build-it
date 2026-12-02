@@ -26,6 +26,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #3 Build a tiny language model from scratch | Six models on one public-domain book, from "knows nothing" to a small transformer, each scored the same way. Tokens, next-token prediction, loss, training, attention, temperature | [`tiny-language-model/`](tiny-language-model/) |
 | #4 This AI is 99.83% accurate. It catches zero fraud | A useless fraud detector, a working one, and the five ideas that tell them apart: class imbalance, the confusion matrix, precision and recall, the threshold, cost | [`fraud-detector/`](fraud-detector/) |
 | #5 I deleted an AI's brain, one piece at a time | GPT-2's 144 attention heads switched off one at a time, a floor at a time, and for good. Ablation, redundancy, specialisation, pruning | [`head-surgery/`](head-surgery/) |
+| #6 I tried to rob my own payment system 5 ways | One tiny shop written twice, junior and senior, and five robberies run on both. The trust boundary, idempotency, race conditions, money as whole numbers, signatures. No installs | [`payment-heist/`](payment-heist/) |
 
 ## Off the Sheet
 
