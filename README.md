@@ -15,6 +15,9 @@ Each episode builds one real thing in under 3 minutes. Every folder here holds t
 | AI image generator (EP 15) | A diffusion model in 74 lines that turns random dots into a picture, two ways to break it, and your own drawing as homework | [`image-generator/`](image-generator/) |
 | A tiny Shazam (EP 16) | Name a song from 3 noisy seconds in about 50 lines: picture, dots, pairs, vote. Plus every test from the video and a helper for your own WAV files | [`shazam/`](shazam/) |
 | A blockchain you can rob (EP 17) | A working chain in 39 lines with no installs: fingerprints, mining, a check that demands proof of work, and three attempts to cheat it | [`blockchain/`](blockchain/) |
+| A real AI agent (EP 18) | An agent from an empty file in 48 lines: a local model, two tools and a loop that tidies a desk. Two ways to break it, including prompt injection | [`tiny-agent/`](tiny-agent/) |
+| An AI that learns to drive (EP 19) | A car that learns to steer by riding along with a teacher: six numbers, 56 lines, no installs. A perfect teacher breaks it | [`learns-to-drive/`](learns-to-drive/) |
+| Tiny LLM, part 2: teach it to chat (EP 20) | The EP 10 model turned into a chatbot: new data, a stop sign and one new block. Every test from the video included | [`tiny-chatbot/`](tiny-chatbot/) |
 
 ## Runtime Lab
 

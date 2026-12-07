@@ -1,0 +1,9 @@
+587058 letters. The first chat: 'q: spell biqpmz\na: b-i-q-p-m-z\n'
+42 tokens
+348234 dials
+untrained: 'qoeyyd9kexl!9brpr!9frt03r!rn3f?un3f?unjonjonjunjjjjjjjjjjjjj'
+0 4.24 'h    -  '
+500 0.69 'hello sam!'
+1000 0.66 'hello sam!'
+1500 0.59 'hello sam!'
+2000 0.68 'hello sam!'
