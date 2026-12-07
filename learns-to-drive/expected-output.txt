@@ -1,0 +1,5 @@
+before any lesson: crashed after 0.1 laps
+brain: [-0.02, -0.19, -0.05, 0.28, 0.04, 0.05]
+the road it learned on: 5 laps, no crash
+a road it has never seen: 5 laps, no crash
+the same road, backwards: 5 laps, no crash
