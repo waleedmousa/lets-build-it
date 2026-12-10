@@ -32,6 +32,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #6 I tried to rob my own payment system 5 ways | One tiny shop written twice, junior and senior, and five robberies run on both. The trust boundary, idempotency, race conditions, money as whole numbers, signatures. No installs | [`payment-heist/`](payment-heist/) |
 | #7 I fed an AI lies: how many until it believed them? | A small model, 30 easy questions and about 700 answers counted by code. Memory and context, knowledge conflict, framing, why a warning is not a lock, and the check that caught the lies | [`fed-it-lies/`](fed-it-lies/) |
 | #8 I gave an AI agent a (fake) credit card | A shopping agent, a pretend card and ten errands, run again as three guardrails are added. Side effects, guardrails in code, the same order once, a human in the loop, receipts not reports | [`agent-with-a-card/`](agent-with-a-card/) |
+| #9 I added four words to my prompt. Did it get better? | One prompt line changed, measured five ways on 30 support messages: a vibe check, a fixed test set, a grader that scored good answers 0 of 30, what the change fixed and broke, and five runs with randomness on. Every answer saved | [`prompt-evals/`](prompt-evals/) |
 
 ## Off the Sheet
 
