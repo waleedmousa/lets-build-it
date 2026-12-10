@@ -12,11 +12,11 @@ def count(rows, grader):
     return sum(r[grader] for r in rows)
 
 
-print("EXPERIMENT 1 · the vibe check: 3 typed bank messages, strict grader")
-for name in ("old", "bank_rule"):
-    rows = log["vibe"][name]
-    print(f"  {NAMES[name]:<11} {count(rows, 'strict')} of {len(rows)}")
-
+print("EXPERIMENT 1 · the vibe check: 3 messages the old prompt gets wrong (13, 25 and 26 of the 30)")
+for i in (12, 24, 25):
+    before, after = log["fixed"]["old"][i], log["fixed"]["four_words"][i]
+    print(f"  {after['message']}")
+    print(f"    wanted {after['gold']} · old prompt: {before['answer']} · four words: {after['answer']}")
 print("\nEXPERIMENT 2 · 30 messages, strict grader (the answer must be exactly the label)")
 for name in ("old", "four_words"):
     rows = log["fixed"][name]
@@ -32,6 +32,9 @@ for name in ("old", "four_words"):
 print("\nEXPERIMENT 4 · what each change fixed and what it broke, against the old prompt")
 old = log["fixed"]["old"]
 for name in ("four_words", "bank_rule"):
+    if name == "bank_rule":
+        typed = log["bank_vibe"]
+        print(f"  the bank rule on 3 typed bank messages: old prompt {count(typed['old'], 'strict')} of 3, bank rule {count(typed['bank_rule'], 'strict')} of 3")
     new = log["fixed"][name]
     fixed = [i for i in range(len(old)) if new[i]["lenient"] and not old[i]["lenient"]]
     broke = [i for i in range(len(old)) if old[i]["lenient"] and not new[i]["lenient"]]

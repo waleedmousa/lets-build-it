@@ -16,8 +16,8 @@ PROMPTS = {
     "bank_rule": BASE + "\nIf the customer mentions their bank, it is a chargeback.",
 }
 
-# Three messages typed by hand to try the bank rule, before any test set existed.
-VIBE = [
+# Three bank messages typed by hand to try the bank rule (the twist in experiment 4).
+BANK_VIBE = [
     ("My bank told me to dispute this payment. I never ordered anything.", "chargeback"),
     ("I reported this charge to my bank as fraud yesterday.", "chargeback"),
     ("My bank is taking the money back from you. Do I still get the item?", "chargeback"),
@@ -60,19 +60,19 @@ def score(rows):
 
 
 os.makedirs("logs", exist_ok=True)
-log = {"vibe": {}, "fixed": {}, "repeat": {}, "temperature": TEMPERATURE, "seeds": SEEDS}
+log = {"bank_vibe": {}, "fixed": {}, "repeat": {}, "temperature": TEMPERATURE, "seeds": SEEDS}
 
 
 def save():
     json.dump(log, open("logs/answers.json", "w"), indent=1)
 
 
-print("Experiment 1: the vibe check (3 typed messages)", flush=True)
+print("The bank rule on 3 typed bank messages (used in experiment 4)", flush=True)
 for name in PROMPTS:
-    log["vibe"][name] = run(name, VIBE); save()
-    print(f"  {name}: {score(log['vibe'][name])}", flush=True)
+    log["bank_vibe"][name] = run(name, BANK_VIBE); save()
+    print(f"  {name}: {score(log['bank_vibe'][name])}", flush=True)
 
-print("Experiments 2 to 4: the same 30 messages, randomness off", flush=True)
+print("Experiments 1 to 4: the same 30 messages, randomness off", flush=True)
 for name in PROMPTS:
     start = time.time()
     log["fixed"][name] = run(name, CASES); save()

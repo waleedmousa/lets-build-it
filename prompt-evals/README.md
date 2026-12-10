@@ -12,7 +12,7 @@ It runs on a laptop. No cloud account, no API key.
 
 | # | Idea | In one line | Where to look |
 |---|---|---|---|
-| 1 | A vibe check is not a test | Three messages you typed yourself will agree with you | `VIBE` in `lab09.py` |
+| 1 | A vibe check is not a test | Three messages you picked yourself will agree with you | Experiment 1 in `report.py` |
 | 2 | A fixed test set | The same 30 messages for every prompt, so scores can be compared | `cases.py` |
 | 3 | Test the grader too | The first grader scored good answers as 0 of 30. Read the failures before you trust a score | `strict()` and `lenient()` |
 | 4 | Fixed and broke | A total is one number. List what the change fixed and what it broke | Experiment 4 in `report.py` |
@@ -50,7 +50,7 @@ The full run took about 12 minutes on a 2-core cloud CPU. It asks the model 549 
 
 ## What we measured
 
-**Experiment 1, the vibe check.** Three bank messages typed by hand: the old prompt got 2 of 3, the bank rule got 3 of 3. It looked like a win. It was three messages.
+**Experiment 1, the vibe check.** The four words on three messages the old prompt gets wrong: the declined card, Canada and the opening hours (messages 13, 25 and 26). All three come back right. It looked like a win. It was three messages, picked because they were already broken.
 
 **Experiments 2 and 3, the same 30 messages with randomness off.**
 
@@ -68,6 +68,8 @@ The strict grader wants the answer to be exactly the label. With the four words,
 | four words | 23 of 30 | 3 (messages 13, 25, 26) | 1 (message 2, a double charge, now called a chargeback) |
 | bank rule | 20 of 30 | 0 | 1 (message 17, a checkout that hangs after the code "my bank texts me", now called a chargeback) |
 
+The bank rule had passed its own vibe check first: on three bank messages typed by hand (`BANK_VIBE`), the old prompt got 2 of 3 and the rule got 3 of 3. And message 9, "My bank reversed the payment after I reported fraud", the one the rule was written for, is still answered `refund`.
+
 **Experiment 5, the same 30 messages five times at temperature 0.7, lenient grader.**
 
 | Prompt | Five runs | Average |
@@ -83,6 +85,7 @@ The plus two from the four words is smaller than the spread between runs, so it 
 - Thirty messages is a small test set. One message moves the score by 3.3 points. Real teams use hundreds.
 - This is one small model on one task. Do not read these numbers as "step by step makes prompts worse". Read them as: measure it on your own cases.
 - With randomness off, your scores should match ours or be very close. With randomness on (experiment 5) they can differ on another machine or another version of `llama-cpp-python`. Ours was 0.3.38 on Python 3.12.
+- Even with randomness off, an answer can depend on what the model was asked just before. In the 30-message run the old prompt calls message 13 (the declined card) a chargeback. Asked alone, as the very first question, it answered `failed_payment`. Keep every answer, and run the whole set in the same order.
 - Both graders only work because the answer is one label. Grading longer answers needs a different kind of grader.
 
 ## Homework
