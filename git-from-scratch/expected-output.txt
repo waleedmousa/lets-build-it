@@ -1,0 +1,44 @@
+== 1. a file becomes an object
+minigit name: ce013625030ba8dba906f756967f9e9ca394464a
+stored bytes: b'blob 6\x00hello\n'
+sha1 of those bytes: ce013625030ba8dba906f756967f9e9ca394464a
+real git hash-object: ce013625030ba8dba906f756967f9e9ca394464a
+three files, two with the same content -> new blobs: 1 | objects now: 3
+== 2. a folder becomes a tree
+100644 blob ce013625030ba8dba906f756967f9e9ca394464a	a.txt
+100644 blob dd7e1c6f0fefe118f0b63d9f10908c460aa317a6	b.txt
+100644 blob ce013625030ba8dba906f756967f9e9ca394464a	copy_of_a.txt
+rename one file -> new objects: ['tree'] | tree id changed: True
+== 3. a commit
+commit 1: fa15f91 | objects: 5 (+5)
+tree 06b1ad83fd9491d4a326a93d3b4050d192ef1113
+author lab <lab@example.com> 1765300000 +0000
+committer lab <lab@example.com> 1765300000 +0000
+
+frist commit
+commit 2, nothing changed: 523d22b | objects: 6 (+1) | new kinds: commit only
+== 4. change one line
+commit 3: b5c1a9c | new objects: ['blob', 'commit', 'tree', 'tree']
+  big blob 12e553b holds 17902 bytes, 1000 lines | on disk 2196 bytes
+  big blob 9fe99bf holds 17893 bytes, 1000 lines | on disk 2178 bytes
+real git log:
+b5c1a9c change one line
+523d22b nothing changed
+fa15f91 frist commit
+real git fsck: ''
+loose objects total: 5107 bytes | after real `git gc`: 2876 bytes in 1 pack | 
+== 5. break it
+changed bytes: 1
+real git fsck after one changed byte:
+missing blob 12e553b7c27c3ef20b878e9be32652afb4991e6f
+error: 0587969d5ee7c94fcab0e73eeec6d2d341b5a6e9: hash-path mismatch, found at: .git/objects/12/e553b7c27c3ef20b878e9be32652afb4991e6f
+restored | fsck: ''
+fix one typo in commit 1 -> [('fa15f91', 'a65ff3a'), ('523d22b', '1354e08'), ('b5c1a9c', 'ccde7d1')] | ids changed: 3 of 3 | new objects: ['commit', 'commit', 'commit']
+ccde7d1 change one line
+1354e08 nothing changed
+a65ff3a first commit
+== extra: the old cards are still there, and a full restore from one commit id
+old commit objects still in the folder after the rewrite: True | objects now: 13
+working folder after deleting everything: []
+after minigit checkout of the newest commit: ['app', 'readme.txt'] | every byte back: True
+after checkout of the ORIGINAL first commit: print('line 500')
