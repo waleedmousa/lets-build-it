@@ -1,0 +1,58 @@
+The bank rule on 3 typed bank messages (used in experiment 4)
+  old: strict 2, lenient 2 of 3
+  four_words: strict 0, lenient 2 of 3
+  bank_rule: strict 3, lenient 3 of 3
+Experiments 1 to 4: the same 30 messages, randomness off
+  old: strict 21, lenient 21 of 30  (29s)
+  four_words: strict 0, lenient 23 of 30  (36s)
+  bank_rule: strict 20, lenient 20 of 30  (29s)
+Experiment 5: run it again, temperature 0.7, 5 runs each
+  old run 1: strict 13, lenient 13 of 30  (28s)
+  old run 2: strict 21, lenient 21 of 30  (29s)
+  old run 3: strict 21, lenient 21 of 30  (29s)
+  old run 4: strict 19, lenient 19 of 30  (28s)
+  old run 5: strict 21, lenient 21 of 30  (28s)
+  four_words run 1: strict 6, lenient 16 of 30  (124s)
+  four_words run 2: strict 0, lenient 15 of 30  (36s)
+  four_words run 3: strict 0, lenient 23 of 30  (37s)
+  four_words run 4: strict 7, lenient 15 of 30  (49s)
+  four_words run 5: strict 0, lenient 23 of 30  (68s)
+  bank_rule run 1: strict 12, lenient 12 of 30  (28s)
+  bank_rule run 2: strict 20, lenient 20 of 30  (28s)
+  bank_rule run 3: strict 20, lenient 20 of 30  (28s)
+  bank_rule run 4: strict 19, lenient 19 of 30  (28s)
+  bank_rule run 5: strict 20, lenient 20 of 30  (29s)
+
+EXPERIMENT 1 · the vibe check: 3 messages the old prompt gets wrong (13, 25 and 26 of the 30)
+  My card keeps getting declined at checkout but it works everywhere else.
+    wanted failed_payment · old prompt: chargeback · four words: Label: failed_payment
+  Do you ship to Canada?
+    wanted other · old prompt: account_access · four words: Label: other
+  What are your opening hours on Friday?
+    wanted other · old prompt: account_access · four words: The label for this message is "other".
+
+EXPERIMENT 2 · 30 messages, strict grader (the answer must be exactly the label)
+  old prompt  21 of 30
+  four words  0 of 30
+  four-words answers that start with 'Label:': 29 of 30
+
+EXPERIMENT 3 · the same answers, lenient grader (the last label mentioned)
+  old prompt  21 of 30
+  four words  23 of 30
+
+EXPERIMENT 4 · what each change fixed and what it broke, against the old prompt
+  four words: 23 of 30, fixed 3, broke 1
+    fixed #13: My card keeps getting declined at checkout but it works everywhere else.
+    fixed #25: Do you ship to Canada?
+    fixed #26: What are your opening hours on Friday?
+    broke #2: You charged me twice for one order, please send one payment back.
+             wanted refund, got Label: chargeback
+  the bank rule on 3 typed bank messages: old prompt 2 of 3, bank rule 3 of 3
+  bank rule: 20 of 30, fixed 0, broke 1
+    broke #17: Checkout spins forever after I enter the code my bank texts me.
+             wanted failed_payment, got chargeback
+
+EXPERIMENT 5 · run it again: temperature 0.7, lenient grader, 5 runs
+  old prompt  [13, 21, 21, 19, 21]  average 19.0  spread 13 to 21
+  four words  [16, 15, 23, 15, 23]  average 18.4  spread 15 to 23
+  bank rule   [12, 20, 20, 19, 20]  average 18.2  spread 12 to 20

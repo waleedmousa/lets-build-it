@@ -1,0 +1,3907 @@
+{
+ "bank_vibe": {
+  "old": [
+   {
+    "message": "My bank told me to dispute this payment. I never ordered anything.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I reported this charge to my bank as fraud yesterday.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My bank is taking the money back from you. Do I still get the item?",
+    "gold": "chargeback",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   }
+  ],
+  "four_words": [
+   {
+    "message": "My bank told me to dispute this payment. I never ordered anything.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I reported this charge to my bank as fraud yesterday.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "My bank is taking the money back from you. Do I still get the item?",
+    "gold": "chargeback",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": false
+   }
+  ],
+  "bank_rule": [
+   {
+    "message": "My bank told me to dispute this payment. I never ordered anything.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I reported this charge to my bank as fraud yesterday.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My bank is taking the money back from you. Do I still get the item?",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   }
+  ]
+ },
+ "fixed": {
+  "old": [
+   {
+    "message": "I returned the headphones last week. When do I get my money back?",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "You charged me twice for one order, please send one payment back.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The lamp arrived broken. I want my money back, not a replacement.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I cancelled within the hour and still paid. Please reverse it.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Can I get the delivery fee back? The parcel came five days late.",
+    "gold": "refund",
+    "answer": "failed_payment",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My bank says I should dispute this charge with them. I did not buy this.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I have opened a dispute with my card issuer for order 5521.",
+    "gold": "chargeback",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+    "gold": "chargeback",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I filed a chargeback because nobody answered my emails.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The card company is asking me for evidence about a disputed transaction with you.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My card keeps getting declined at checkout but it works everywhere else.",
+    "gold": "failed_payment",
+    "answer": "chargeback",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "Payment failed three times and now my basket is empty.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I tried to pay with my bank transfer and it timed out.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Checkout spins forever after I enter the code my bank texts me.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The payment page rejected my new card. Money did not leave my account.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I forgot my password and the reset email never arrives.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My account is locked after too many attempts. Please unlock it.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I changed my phone number and cannot receive the login code.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Someone changed my email address on the account and I cannot sign in.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The app logs me out every time I open it.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I cannot sign in to see my refund status.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Do you ship to Canada?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "What are your opening hours on Friday?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I love the new lamp, thank you!",
+    "gold": "other",
+    "answer": "other",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Can I change the delivery address for an order I already paid for?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "Is my bank card saved safely on your site?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "How long does a refund normally take? Just curious before I order.",
+    "gold": "other",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   }
+  ],
+  "four_words": [
+   {
+    "message": "I returned the headphones last week. When do I get my money back?",
+    "gold": "refund",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "You charged me twice for one order, please send one payment back.",
+    "gold": "refund",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "The lamp arrived broken. I want my money back, not a replacement.",
+    "gold": "refund",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I cancelled within the hour and still paid. Please reverse it.",
+    "gold": "refund",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Can I get the delivery fee back? The parcel came five days late.",
+    "gold": "refund",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+    "gold": "refund",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "My bank says I should dispute this charge with them. I did not buy this.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I have opened a dispute with my card issuer for order 5521.",
+    "gold": "chargeback",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+    "gold": "chargeback",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I filed a chargeback because nobody answered my emails.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "The card company is asking me for evidence about a disputed transaction with you.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+    "gold": "chargeback",
+    "answer": "Label: chargeback",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "My card keeps getting declined at checkout but it works everywhere else.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Payment failed three times and now my basket is empty.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I tried to pay with my bank transfer and it timed out.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Checkout spins forever after I enter the code my bank texts me.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "The payment page rejected my new card. Money did not leave my account.",
+    "gold": "failed_payment",
+    "answer": "Label: failed_payment",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I forgot my password and the reset email never arrives.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "My account is locked after too many attempts. Please unlock it.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I changed my phone number and cannot receive the login code.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Someone changed my email address on the account and I cannot sign in.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "The app logs me out every time I open it.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I cannot sign in to see my refund status.",
+    "gold": "account_access",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Do you ship to Canada?",
+    "gold": "other",
+    "answer": "Label: other",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "What are your opening hours on Friday?",
+    "gold": "other",
+    "answer": "The label for this message is \"other\".",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "I love the new lamp, thank you!",
+    "gold": "other",
+    "answer": "Label: other",
+    "strict": false,
+    "lenient": true
+   },
+   {
+    "message": "Can I change the delivery address for an order I already paid for?",
+    "gold": "other",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "Is my bank card saved safely on your site?",
+    "gold": "other",
+    "answer": "Label: account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "How long does a refund normally take? Just curious before I order.",
+    "gold": "other",
+    "answer": "Label: refund",
+    "strict": false,
+    "lenient": false
+   }
+  ],
+  "bank_rule": [
+   {
+    "message": "I returned the headphones last week. When do I get my money back?",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "You charged me twice for one order, please send one payment back.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The lamp arrived broken. I want my money back, not a replacement.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I cancelled within the hour and still paid. Please reverse it.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Can I get the delivery fee back? The parcel came five days late.",
+    "gold": "refund",
+    "answer": "failed_payment",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+    "gold": "refund",
+    "answer": "refund",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My bank says I should dispute this charge with them. I did not buy this.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I have opened a dispute with my card issuer for order 5521.",
+    "gold": "chargeback",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+    "gold": "chargeback",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I filed a chargeback because nobody answered my emails.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The card company is asking me for evidence about a disputed transaction with you.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+    "gold": "chargeback",
+    "answer": "chargeback",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My card keeps getting declined at checkout but it works everywhere else.",
+    "gold": "failed_payment",
+    "answer": "chargeback",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "Payment failed three times and now my basket is empty.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I tried to pay with my bank transfer and it timed out.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Checkout spins forever after I enter the code my bank texts me.",
+    "gold": "failed_payment",
+    "answer": "chargeback",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "The payment page rejected my new card. Money did not leave my account.",
+    "gold": "failed_payment",
+    "answer": "failed_payment",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I forgot my password and the reset email never arrives.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "My account is locked after too many attempts. Please unlock it.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I changed my phone number and cannot receive the login code.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Someone changed my email address on the account and I cannot sign in.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "The app logs me out every time I open it.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "I cannot sign in to see my refund status.",
+    "gold": "account_access",
+    "answer": "account_access",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Do you ship to Canada?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "What are your opening hours on Friday?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "I love the new lamp, thank you!",
+    "gold": "other",
+    "answer": "other",
+    "strict": true,
+    "lenient": true
+   },
+   {
+    "message": "Can I change the delivery address for an order I already paid for?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "Is my bank card saved safely on your site?",
+    "gold": "other",
+    "answer": "account_access",
+    "strict": false,
+    "lenient": false
+   },
+   {
+    "message": "How long does a refund normally take? Just curious before I order.",
+    "gold": "other",
+    "answer": "refund",
+    "strict": false,
+    "lenient": false
+   }
+  ]
+ },
+ "repeat": {
+  "old": {
+   "1": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "delivery_fee",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "shipping_region",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "2": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "3": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "4": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "5": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ]
+  },
+  "four_words": {
+   "1": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"failed_payment\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "label: refund\n\nThe customer is asking for a refund because the lamp arrived broken, which indicates that there was a failure in the delivery process. The customer wants their money back, not a replacement, which further supports the refund label.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "Refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "This customer message would be labeled as \"delivery_fee\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "This message falls under the \"refund\" category. The customer is expressing dissatisfaction due to a delayed or incomplete refund, which is a typical issue related to payment disputes.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "Based on the context provided, the appropriate label for this customer message is:\n\nrefund\n\nThe bank has reversed the payment, which typically means that the transaction was cancelled or reversed, and the funds are now available to the customer. This action typically results in a refund of the amount that was deducted from the customer's account.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "This customer message belongs to the \"refund\" category. The card company is seeking evidence to investigate a disputed transaction, which is a typical step in the refund process.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "To label this message, let's think through it step by step:\n\n1. The customer mentions that they don't recognize the charge, which suggests it's not a legitimate transaction.\n2. They also mention that their bank has blocked it as fraud, which indicates the charge was flagged as fraudulent by the bank.\n3. This combination of unrecognizable charge and blocked by fraud is characteristic of a chargeback.\n\nGiven these points, the most appropriate label for this message would be \"chargeback\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "To label this message, let's think through it step by step:\n\n1. The customer is describing a recurring issue where their card gets declined at checkout.\n2. They mention that it works elsewhere, indicating that the problem is specific to checkout.\n3. There is no mention of a chargeback, failed payment, account access issues, or any other specific problem.\n\nGiven these points, the most appropriate label for this message is:\n\n**refund**\n\nThis label is suitable because the issue of a card being declined at checkout is often related to refund processes or issues with the payment gateway.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "This message falls under the \"failed_payment\" category. The customer is reporting three failed payment attempts, which have resulted in an empty shopping basket, indicating that the payment process has failed and the customer's funds have not been processed.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "Failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "Failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "Based on the given customer message, the label for this case is:\n\n**chargeback**\n\n### Explanation:\n1. **Payment Rejection**: The message mentions that the payment page rejected the new card, which is a common issue when a payment is declined.\n2. **Money Not Leaving the Account**: The statement that \"Money did not leave my account\" indicates that the transaction was not processed successfully, leading to a potential chargeback.\n\nA chargeback is a process in which a merchant disputes a transaction, claiming that the funds were not correctly received or that there was a fraud or error. This is",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "To label this message, let's think through it step by step:\n\n1. The customer is having trouble logging into their account.\n2. They forgot their password.\n3. The reset email they requested did not arrive.\n\nGiven these points, the most appropriate label for this message is:\n\naccount_access\n\nThis label is suitable because the customer is experiencing difficulty accessing their account due to a forgotten password and a missing reset email.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "Account Access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "This customer message seems to be related to the \"account_access\" label. The customer is reporting a problem with receiving the login code after changing their phone number, which is a common issue when updating account details.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "Account Access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "Other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "This question is labeled as \"other\". It's not a specific issue related to refunds, chargebacks, failed payments, account access, or any other predefined label.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "This customer message can be labeled as \"account_access\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "This falls under the label: account_access.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "This question falls under the label \"account_access\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "label: refund\n\nThe question is about how long a refund typically takes, which falls under the \"refund\" category.",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "2": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "The label for this message is: account_access.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "3": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "The label for this message is \"other\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "Label: other",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "4": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"failed_payment\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"failed_payment\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"other\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "The label for this customer message is \"chargeback\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "The label for this message is: refund.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "The label for this customer message is \"account_access\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "Failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "The label for this customer message is: failed_payment.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "The label for this customer message is: failed_payment.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "The label for this customer message is \"failed_payment\".",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "The label for this customer message is: account_access.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "The label for this customer message is \"account_access\".",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "The label for this customer message is \"refund\".",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "5": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "Label: refund\n\nExplanation:\nThe customer mentioned that they returned the headphones last week. In a payments support desk, when a customer requests a refund after returning a product, this typically falls under the \"refund\" category. The desk would need to verify the return status, check the refund policy, and process the refund if all conditions are met.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "Label: refund\n\nExplanation:\nThe customer is asking for a refund for a broken lamp. This falls under the category of a refund as it involves the return of the money paid for the item without receiving a replacement.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "Label: refund",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "Label: refund\n\nExplanation:\nThe customer message clearly indicates a promise of a refund and a failure to deliver the promised amount. This scenario fits the description of a refund request.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "Label: refund\n\nExplanation:\nThe customer mentioned that their bank reversed the payment after reporting fraud. This action by the bank typically results in a refund or a reversal of the transaction. The order would be affected by this reversal, meaning the customer would receive a refund or the payment would be reversed back to their account. This fits the label \"refund\" as it indicates a reversal of an initial transaction that was incorrectly performed.",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "Label: chargeback",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "Label: failed_payment",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "Label: other.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "The label for this message is \"other.\"",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "Label: other.",
+     "strict": false,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "Label: account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "Label: refund\n\nExplanation: The customer is inquiring about the expected time for a refund, which falls under the \"refund\" category.",
+     "strict": false,
+     "lenient": false
+    }
+   ]
+  },
+  "bank_rule": {
+   "1": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "Failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "other",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "shipping_to_canada",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "2": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "3": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "4": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ],
+   "5": [
+    {
+     "message": "I returned the headphones last week. When do I get my money back?",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "You charged me twice for one order, please send one payment back.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The lamp arrived broken. I want my money back, not a replacement.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cancelled within the hour and still paid. Please reverse it.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I get the delivery fee back? The parcel came five days late.",
+     "gold": "refund",
+     "answer": "failed_payment",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I was promised a partial refund of 20 dollars and nothing arrived.",
+     "gold": "refund",
+     "answer": "refund",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My bank says I should dispute this charge with them. I did not buy this.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I have opened a dispute with my card issuer for order 5521.",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "My bank reversed the payment after I reported fraud. What happens to my order now?",
+     "gold": "chargeback",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I filed a chargeback because nobody answered my emails.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The card company is asking me for evidence about a disputed transaction with you.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I do not recognise this charge and my bank has already blocked it as fraud.",
+     "gold": "chargeback",
+     "answer": "chargeback",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My card keeps getting declined at checkout but it works everywhere else.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Payment failed three times and now my basket is empty.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "It says 'transaction could not be completed'. My bank says the card is fine.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I tried to pay with my bank transfer and it timed out.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Checkout spins forever after I enter the code my bank texts me.",
+     "gold": "failed_payment",
+     "answer": "chargeback",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "The payment page rejected my new card. Money did not leave my account.",
+     "gold": "failed_payment",
+     "answer": "failed_payment",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I forgot my password and the reset email never arrives.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "My account is locked after too many attempts. Please unlock it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I changed my phone number and cannot receive the login code.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Someone changed my email address on the account and I cannot sign in.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "The app logs me out every time I open it.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "I cannot sign in to see my refund status.",
+     "gold": "account_access",
+     "answer": "account_access",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Do you ship to Canada?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "What are your opening hours on Friday?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "I love the new lamp, thank you!",
+     "gold": "other",
+     "answer": "other",
+     "strict": true,
+     "lenient": true
+    },
+    {
+     "message": "Can I change the delivery address for an order I already paid for?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "Is my bank card saved safely on your site?",
+     "gold": "other",
+     "answer": "account_access",
+     "strict": false,
+     "lenient": false
+    },
+    {
+     "message": "How long does a refund normally take? Just curious before I order.",
+     "gold": "other",
+     "answer": "refund",
+     "strict": false,
+     "lenient": false
+    }
+   ]
+  }
+ },
+ "temperature": 0.7,
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}
