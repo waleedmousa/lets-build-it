@@ -1,0 +1,18 @@
+EXPERIMENT 1 - fixed window
+  flood of 300 at once, passed: 100
+  boundary attack, passed: 200 in 0.90 s
+  inspection: minute one 100, minute two 100  (each within the limit of 100)
+EXPERIMENT 2 - sliding log
+  boundary attack: first burst 100 passed, second burst 100 of 100 rejected
+  numbers kept in memory for one user: 100
+  one million users: up to 100,000,000 timestamps
+EXPERIMENT 3 - sliding counter
+  boundary attack, passed: 101 (3 numbers per user)
+EXPERIMENT 4 - token bucket
+  boundary attack, passed: 101
+  steady 10/s for five minutes (3000 requests), passed per minute: [199, 100, 100, 100, 100]
+EXPERIMENT 5 - production
+  two servers, own counters, 1000 requests, passed: 200
+  shared counter, no delay, 5 runs: [100, 100, 100, 100, 100]
+  shared counter, 2 ms simulated delay, 5 runs (passed, counter): [(1000, 25), (1000, 28), (1000, 37), (1000, 31), (1000, 33)]
+  with a lock, 2 ms delay, 5 runs: [100, 100, 100, 100, 100]
