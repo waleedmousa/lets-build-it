@@ -1,18 +1,13 @@
-EXPERIMENT 1 - fixed window
-  flood of 300 at once, passed: 100
-  boundary attack, passed: 200 in 0.90 s
-  inspection: minute one 100, minute two 100  (each within the limit of 100)
-EXPERIMENT 2 - sliding log
-  boundary attack: first burst 100 passed, second burst 100 of 100 rejected
-  numbers kept in memory for one user: 100
-  one million users: up to 100,000,000 timestamps
-EXPERIMENT 3 - sliding counter
-  boundary attack, passed: 101 (3 numbers per user)
-EXPERIMENT 4 - token bucket
-  boundary attack, passed: 101
-  steady 10/s for five minutes (3000 requests), passed per minute: [199, 100, 100, 100, 100]
-EXPERIMENT 5 - production
-  two servers, own counters, 1000 requests, passed: 200
-  shared counter, no delay, 5 runs: [100, 100, 100, 100, 100]
-  shared counter, 2 ms simulated delay, 5 runs (passed, counter): [(1000, 25), (1000, 28), (1000, 37), (1000, 31), (1000, 33)]
-  with a lock, 2 ms delay, 5 runs: [100, 100, 100, 100, 100]
+boundary burst (allowed, max in 1 s, max in 60 s, numbers stored): {'FixedWindow': (200, 200, 200, 2), 'SlidingLog': (100, 100, 100, 100), 'SlidingCounter': (101, 101, 101, 3), 'TokenBucket': (101, 101, 101, 2)}
+steady 10/s for 5 min: {'FixedWindow': (500, 11, 101, 2), 'SlidingLog': (500, 11, 100, 100), 'SlidingCounter': (500, 11, 101, 3), 'TokenBucket': (599, 11, 199, 2)}
+300 at once after a quiet hour: {'FixedWindow': (100, 100, 100, 2), 'SlidingLog': (100, 100, 100, 100), 'SlidingCounter': (100, 100, 100, 3), 'TokenBucket': (100, 100, 100, 2)}
+two servers, local counters, 1,000 requests in 10 s: allowed 200
+FixedWindow steady 10/s: first minute 100 | each later minute [100, 100, 100, 100] | total 500
+SlidingLog steady 10/s: first minute 100 | each later minute [100, 100, 100, 100] | total 500
+SlidingCounter steady 10/s: first minute 100 | each later minute [100, 100, 100, 100] | total 500
+TokenBucket steady 10/s: first minute 199 | each later minute [100, 100, 100, 100] | total 599
+token bucket vs 2/s for 5 min: sent 600, allowed 599, first minute 120
+token bucket vs 5/s for 5 min: sent 1500, allowed 599, first minute 199
+race, 50 threads x 20 requests, limit 100 | read-then-write, no pause: allowed [100, 100, 100, 100, 100] | counter says [100, 100, 100, 100, 100]
+race, 50 threads x 20 requests, limit 100 | read-then-write, 0.5 ms between read and write: allowed [1000, 1000, 1000, 1000, 1000] | counter says [30, 28, 28, 28, 28]
+race, 50 threads x 20 requests, limit 100 | one atomic step (lock): allowed [100, 100, 100, 100, 100] | counter says [100, 100, 100, 100, 100]

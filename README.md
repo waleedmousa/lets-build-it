@@ -34,7 +34,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #8 I gave an AI agent a (fake) credit card | A shopping agent, a pretend card and ten errands, run again as three guardrails are added. Side effects, guardrails in code, the same order once, a human in the loop, receipts not reports | [`agent-with-a-card/`](agent-with-a-card/) |
 | #9 I added four words to my prompt. Did it get better? | One prompt line changed, measured five ways on 30 support messages: a vibe check, a fixed test set, a grader that scored good answers 0 of 30, what the change fixed and broke, and five runs with randomness on. Every answer saved | [`prompt-evals/`](prompt-evals/) |
 | #10 I rebuilt Git in 60 lines of Python | A tiny Git that the real Git can read: a file becomes a blob, a folder becomes a tree, a commit is four lines. Then five experiments, including one flipped byte and one fixed typo that changes every commit ID | [`git-from-scratch/`](git-from-scratch/) |
-| #11 Four rate limiters, and what each one lets through | The fixed window, sliding log, sliding counter and token bucket, each under 10 lines, attacked the same five ways: the boundary burst, memory per user, a steady attacker, two servers, and a race condition behind a shared counter. No installs | [`rate-limiters/`](rate-limiters/) |
+| #11 My rate limit was 100. The server got 1,000 | Four rate limiters in under 10 lines each (fixed window, sliding log, sliding counter, token bucket), the same attacks against all four, then two servers and a real race between 50 threads on one shared counter | [`rate-limiters/`](rate-limiters/) |
 
 ## Off the Sheet
 
