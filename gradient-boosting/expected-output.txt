@@ -1,0 +1,55 @@
+$ python boost.py
+rows 20640 train 15480 test 5160
+guess the average every time: 1.159
+one tiny tree (4 leaves): 0.858
+one giant tree: 14891 leaves | train 0.0 | test 0.733
+    1 tiny trees, rate 0.3: train 1.013 | test 1.015
+    2 tiny trees, rate 0.3: train 0.924 | test 0.927
+    5 tiny trees, rate 0.3: train 0.796 | test 0.799
+   10 tiny trees, rate 0.3: train 0.690 | test 0.695
+   50 tiny trees, rate 0.3: train 0.543 | test 0.552
+  100 tiny trees, rate 0.3: train 0.505 | test 0.525
+  300 tiny trees, rate 0.3: train 0.448 | test 0.493
+ 1000 tiny trees, rate 0.3: train 0.380 | test 0.477
+best test error at 977 trees: 0.477
+    1 deep trees (depth 6), rate 1.0: train 0.661 | test 0.684
+   10 deep trees (depth 6), rate 1.0: train 0.432 | test 0.581
+  100 deep trees (depth 6), rate 1.0: train 0.191 | test 0.645
+ 1000 deep trees (depth 6), rate 1.0: train 0.001 | test 0.672
+deep + rate 1.0: best test at 6 trees: 0.571
+
+$ python by_hand.py
+features: ['MedInc', 'HouseAge', 'AveRooms', 'AveBedrms', 'Population', 'AveOccup', 'Latitude', 'Longitude'] | train 15480 test 5160 | average value 2.063
+hand-made one-question tree: is MedInc <= 5.04? yes -> 1.732, no -> 3.311 | test error 0.966
+sklearn one-question tree: feature MedInc threshold 5.04 | test error 0.966
+  1 hand-made one-question trees, rate 0.3: test error 1.063
+ 10 hand-made one-question trees, rate 0.3: test error 0.812
+ 50 hand-made one-question trees, rate 0.3: test error 0.654
+first five questions asked: ['MedInc', 'MedInc', 'MedInc', 'MedInc', 'MedInc']
+highest income in the training data: 15.0 | median district income: 3.53
+  median district but income =   2 (x$10,000): predicted value 1.637
+  median district but income =   5 (x$10,000): predicted value 2.411
+  median district but income =  10 (x$10,000): predicted value 3.462
+  median district but income =  15 (x$10,000): predicted value 3.476
+  median district but income =  20 (x$10,000): predicted value 3.414
+  median district but income =  50 (x$10,000): predicted value 3.414
+  median district but income = 100 (x$10,000): predicted value 3.414
+
+$ python details.py
+average price in the training data: $206,300
+four example neighborhoods (price, what the average guess leaves over):
+  row 10309: price $286,300 | income $67,800 | left over +$80,000
+  row  3790: price $176,300 | income $31,400 | left over -$30,000
+  row     0: price $94,800 | income $22,600 | left over -$111,500
+  row     1: price $342,900 | income $73,000 | left over +$136,600
+inside the tiny tree (3 questions, 4 leaves):
+  question: is MedInc <= 5.04?  (15,480 neighborhoods reach it)
+  question: is MedInc <= 3.08?  (12,224 neighborhoods reach it)
+  leaf: answer $136,300  (5,910 neighborhoods)
+  leaf: answer $207,600  (6,314 neighborhoods)
+  question: is MedInc <= 6.88?  (3,256 neighborhoods reach it)
+  leaf: answer $292,300  (2,314 neighborhoods)
+  leaf: answer $426,000  (942 neighborhoods)
+giant tree: the longest path asks 37 questions
+depth 6, rate 1.0, error on the hidden neighborhoods by number of trees: after 1: $68,400 | after 6: $57,100 | after 10: $58,100 | after 100: $64,500 | after 1,000: $67,200 | best at 6 trees
+depth 6, rate 1.0, error on its own homework after 1,000 trees: $84
