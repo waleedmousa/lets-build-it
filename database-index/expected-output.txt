@@ -1,0 +1,32 @@
+$ python index.py
+full scan: rows checked before it was found: 734,113 | worst case: 1,000,000
+b-tree: keys per node 100 | levels: 3 | nodes per level: [1, 100, 10000]
+b-tree lookup: nodes read: 3 | comparisons (binary search inside each node): about 21 | found: True
+sqlite plan without index: SCAN passengers
+sqlite plan with index:    SEARCH passengers USING INDEX by_id (id=?)
+sqlite: scan 21.8 ms | with index 0.0035 ms | 6,186x faster | building the index took 0.32 s
+sqlite plan for a query the index cannot help: SCAN passengers
+
+$ python more_experiments.py
+sorted list, halving search: checks to find the target: 19
+full scan for a number that is not there: rows checked 1000000
+rows     1,000,000: signs to read with 100 keys per sign = 3
+rows    10,000,000: signs to read with 100 keys per sign = 4
+rows   100,000,000: signs to read with 100 keys per sign = 4
+rows 1,000,000,000: signs to read with 100 keys per sign = 5
+insert 200,000 rows with 0 indexes: 0.09 s (middle of 3 runs)
+insert 200,000 rows with 1 indexes: 0.21 s (middle of 3 runs)
+insert 200,000 rows with 5 indexes: 0.82 s (middle of 3 runs)
+SEARCH passengers USING INDEX by_id (id=?)              |     0.080 ms | rows      1 | where id = 83786243
+SCAN passengers                                         |    47.618 ms | rows 100195 | where id % 10 = 3
+SCAN passengers                                         |    24.381 ms | rows      1 | where id + 0 = 83786243
+SEARCH passengers USING INDEX by_name (name=?)          |     0.023 ms | rows      1 | where name = 'p83786243'
+SCAN passengers                                         |    56.896 ms | rows      1 | where lower(name) = 'p83786243'
+SCAN passengers                                         |    55.785 ms | rows      4 | where name like '%786243'
+SEARCH passengers USING INDEX by_id (id>? AND id<?)     |     0.479 ms | rows     14 | where id between 83786243 and 83787243
+
+$ python two_more_checks.py
+not on the list, no index: SCAN passengers | 27.1 ms
+not on the list, with index: SEARCH passengers USING INDEX by_id (id=?) | 0.0035 ms
+lower(name), index on name: SCAN passengers | 58.4 ms
+lower(name), index on lower(name): SEARCH passengers USING INDEX by_lower_name (<expr>=?) | 0.0039 ms
