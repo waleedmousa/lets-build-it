@@ -37,6 +37,21 @@ scikit-learn version can move a last digit.
 The scripts print errors in units of $100,000, so `0.525` means **$52,500**. "Error" is the typical miss (root mean squared error)
 on 5,160 neighborhoods the model never saw.
 
+## The terminal lines in the video
+
+The video shows a few lines of the output at a time. These are the exact commands (macOS and Linux; on Windows, run the script and read the same lines in its output):
+
+```
+python by_hand.py | grep tree:                       # my one question against the library's
+python by_hand.py | grep trees,                      # the loop with my own one-question trees
+python boost.py | grep "deep +"                      # full trust, bigger trees: best after 6 trees
+python boost.py | grep "1000 deep"                   # the same settings after 1,000 trees
+python by_hand.py | grep "income =" | head -4        # raise the income, inside the data
+python by_hand.py | grep "income =" | tail -3        # and past the edge of it
+```
+
+Each command runs the whole script first, so `boost.py` takes about a minute before its lines appear. The video cuts that wait. The numbers are in units of $100,000, so `0.571` is a miss of $57,100.
+
 ## What we measured
 
 | # | Experiment | Typical miss on hidden neighborhoods |
