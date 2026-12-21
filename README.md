@@ -36,6 +36,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #10 I rebuilt Git in 60 lines of Python | A tiny Git that the real Git can read: a file becomes a blob, a folder becomes a tree, a commit is four lines. Then five experiments, including one flipped byte and one fixed typo that changes every commit ID | [`git-from-scratch/`](git-from-scratch/) |
 | #11 My rate limit was 100. The server got 1,000 | Four rate limiters in under 10 lines each (fixed window, sliding log, sliding counter, token bucket), the same attacks against all four, then two servers and a real race between 50 threads on one shared counter | [`rate-limiters/`](rate-limiters/) |
 | #12 One giant tree lost to 100 tiny trees | Gradient boosting by hand on California house prices: guess the average, one tiny tree, a giant tree that memorizes 15,480 neighborhoods, then 100 tiny trees trained on what is left. Plus the settings that break it and the question a tree cannot answer | [`gradient-boosting/`](gradient-boosting/) |
+| #13 Find 1 passenger in 1,000,000 | The database index: walk every row (734,113 checks), sort and halve (19), then a B-tree built by hand (3 signs). Checked on SQLite with `EXPLAIN QUERY PLAN`: SCAN becomes SEARCH. Plus the queries that waste an index and what five indexes cost on every insert | [`database-index/`](database-index/) |
 
 ## Off the Sheet
 
