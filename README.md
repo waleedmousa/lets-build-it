@@ -37,6 +37,7 @@ The long videos on the same channel. Each lab is one full build, taught the same
 | #11 My rate limit was 100. The server got 1,000 | Four rate limiters in under 10 lines each (fixed window, sliding log, sliding counter, token bucket), the same attacks against all four, then two servers and a real race between 50 threads on one shared counter | [`rate-limiters/`](rate-limiters/) |
 | #12 One giant tree lost to 100 tiny trees | Gradient boosting by hand on California house prices: guess the average, one tiny tree, a giant tree that memorizes 15,480 neighborhoods, then 100 tiny trees trained on what is left. Plus the settings that break it and the question a tree cannot answer | [`gradient-boosting/`](gradient-boosting/) |
 | #13 Find 1 passenger in 1,000,000 | The database index: walk every row (734,113 checks), sort and halve (19), then a B-tree built by hand (3 signs). Checked on SQLite with `EXPLAIN QUERY PLAN`: SCAN becomes SEARCH. Plus the queries that waste an index and what five indexes cost on every insert | [`database-index/`](database-index/) |
+| #14 1,995 customers saw the wrong price | Caching by hand on one shop: the four-line cache (28 ms becomes 21 ns, and why 2,000 page views only got 3.3× faster), a shelf with a size (LRU), a lifetime (TTL) and the stale price, the stampede when a best seller expires, and the key that breaks everything. Plus an expert bench: the speed bump, the dead link, lifetimes that all end together, and the crawler | [`caching/`](caching/) |
 
 ## Off the Sheet
 
