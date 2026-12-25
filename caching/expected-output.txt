@@ -1,0 +1,32 @@
+
+1. THE WIN: DON'T ASK TWICE
+   the product page, asked the database: 28.0 ms   {'id': 9291, 'name': 'product-9291', 'price': 28.81, 'sold': 269}
+   the same page, read back from a dict:  21 ns   (1,340,848x faster)
+   2,000 page views, no cache:   2,000 database queries, 62.1 s
+   2,000 page views, with cache: 689 database queries, 18.7 s  (hit rate 65.5%, 3.3x faster)
+   689 different products were asked for the first time. A cache only helps the second time.
+
+2. THE SIZE: WHAT TO KEEP
+   100,000 page views, a cache with no limit: 7,448 pages kept, and it never throws one away
+   cache holds     10 of 10,000 products (  0.1%): answers 22.7% of page views
+   cache holds    100 of 10,000 products (  1.0%): answers 52.7% of page views
+   cache holds  1,000 of 10,000 products ( 10.0%): answers 77.9% of page views
+   cache holds 10,000 of 10,000 products (100.0%): answers 92.6% of page views
+   same 100 slots, two ways to throw out: least recently used 52.7%  |  oldest first 47.5%
+
+3. THE STALE PRICE
+   best seller costs $28.81. 10 views a second for 10 minutes. At second 100.5 the price drops to $23.05.
+   keep 5 minutes                    : 1,995 customers saw the old price |    2 database queries (6,000 without a cache)
+   keep 1 minute                     :   195 customers saw the old price |   10 database queries (6,000 without a cache)
+   keep 1 second                     :     5 customers saw the old price |  600 database queries (6,000 without a cache)
+   keep 5 minutes + forget on change :     0 customers saw the old price |    3 database queries (6,000 without a cache)
+
+4. THE STAMPEDE
+   50 requests the instant the page expires, no protection           : slow query ran 50 times | last answer after    726 ms
+   50 requests the instant the page expires, one asks, the rest wait : slow query ran  1 times | last answer after     30 ms
+
+5. BREAK IT
+   key = (product, visitor): 2,000 page views, 2,000 database queries, hit rate 0.0%, 2,000 entries nobody will read again
+   one question to a cache server in another process (same machine): 48 microseconds
+   in front of the slow page (27,705 microseconds): the cache is 581x faster. Keep it.
+   in front of an indexed lookup (3.7 microseconds): the cache is 13x SLOWER. It is a speed bump.
