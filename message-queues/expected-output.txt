@@ -1,0 +1,39 @@
+
+1. THE CHECKOUT THAT WAITS
+   50 checkouts, the three jobs done while the customer waits: each customer waits 61 ms
+   50 checkouts, the jobs written on a queue instead:          each customer waits 2 microseconds, 50 jobs waiting for a worker
+   email service down, jobs done in the checkout: 50 of 50 customers cannot buy
+   email service down, jobs on the queue:          0 of 50 customers notice. 50 emails wait.
+
+2. THE ORDER THAT VANISHED
+   queue in memory, 1,000 orders, the program is killed mid-way: 401 shipped, 599 orders gone. No error, no log, nothing to retry.
+   queue on disk, same kill: 400 shipped before the crash, 601 still safely on the queue
+   start the worker again, a minute later: 1,000 of 1,000 orders shipped, 0 lost. Shipped twice: 1
+
+3. WHEN DO YOU CROSS IT OFF?
+   cross it off, then do the work (worker dies on about 5% of jobs): 27 of 1,000 emails never sent, 0 sent twice
+   do the work, then cross it off:                                    0 never sent, 24 sent twice
+
+4. TWICE
+   do the work, cross it off, and remember what you already did:      0 never sent, 0 sent twice (25 repeats arrived and were refused)
+
+5. BREAK IT: ONE BAD MESSAGE
+   retry forever               : 6 of 1,000 orders handled | message 7 tried 99,994 times | set aside: nothing
+   3 tries, then set it aside  : 999 of 1,000 orders handled | message 7 tried 3 times | set aside: [(7, 3, "invalid literal for int() with base 10: 'three'")]
+
+A. THE QUEUE THAT ONLY GROWS
+   1 worker : after  1 min:  1,200 waiting, a new order waits    12 s | after 10 min: 12,000 waiting, a new order waits   120 s | after 60 min: 72,000 waiting, a new order waits   720 s
+   2 workers: after  1 min:      0 waiting, a new order waits     0 s | after 10 min:      0 waiting, a new order waits     0 s | after 60 min:      0 waiting, a new order waits     0 s
+
+B. THE TIMEOUT THAT IS TOO SHORT
+   job takes 3 s, message hidden for  2 s, two workers, zero crashes: 99 of 100 jobs done twice, 199 runs in total
+   job takes 3 s, message hidden for 10 s, two workers, zero crashes: 0 of 100 jobs done twice, 100 runs in total
+
+C. THE RETRY STORM
+   try again right away (10 times a second)      : 300,000 calls into the dead service | busiest second while it is down 10,000 | busiest second after it recovers 1,000
+   wait 1, 2, 4, 8 s...                          :   5,000 calls into the dead service | busiest second while it is down  1,000 | busiest second after it recovers 1,000
+   wait 1, 2, 4, 8 s... each with a random share :   6,521 calls into the dead service | busiest second while it is down    674 | busiest second after it recovers    47
+
+D. THE MESSAGE THAT WAS NEVER SENT
+   save the order, then send the message (server dies between the two, 1 time in 1,000): 15 of 10,000 orders saved with no message. Paid, never shipped.
+   save the order AND a note-to-send in one transaction, a relay sends the notes: 9,985 orders saved, 9,985 messages, 0 orders with no message (15 checkouts failed cleanly)

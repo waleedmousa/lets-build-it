@@ -4,3 +4,8 @@ __pycache__/
 big_sales.csv
 creditcard.csv
 tiny.pt
+shop.db
+model.gguf
+shop16.db
+queue.db
+shipped_*.txt
