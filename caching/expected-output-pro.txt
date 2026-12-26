@@ -1,0 +1,25 @@
+
+A. THE AVERAGE LIES
+   2,000 views with the cache: average 11.6 ms | middle view 1.6 microseconds | slowest 1% wait 43 ms or more
+   689 of 2,000 views (34.5%) still paid the full trip
+
+B. THE DEAD LINK
+   2,000 clicks on 20 dead links, keeping only real answers: 2,000 trips to the database, hit rate 0.0%
+   2,000 clicks on 20 dead links, keeping 'not there' too:  20 trips to the database
+
+C. EVERYTHING EXPIRES TOGETHER
+   every lifetime exactly 5 minutes  : a normal second 18 trips | worst second 271 trips (second 300) | 15x a normal second
+   lifetimes between 4 and 6 minutes : a normal second 23 trips | worst second 58 trips (second 358) | 3x a normal second
+
+D. THE CRAWLER
+   100 slots, customers only:                         52.7% of customer views answered
+   100 slots, plus a crawler reading every page:      42.1%
+   100 slots, crawler, shelve only on the second ask: 58.2%
+   100 slots, no crawler, shelve only on the second ask: 58.2%
+
+E. SOMEONE ELSE'S PAGE
+   key = product, page greets the visitor: 1,310 of 2,000 visitors were greeted with someone else's name (65.5%)
+   hit rate stayed at 65.5%. The speed chart cannot see this one either.
+
+F. SERVE THE OLD ONE WHILE YOU FETCH THE NEW ONE
+   50 requests on an expired best seller: slow query ran 1 time | 49 were answered within 0.01 ms with the old page | the one that refreshed took 37 ms
