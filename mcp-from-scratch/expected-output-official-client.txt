@@ -1,0 +1,6 @@
+official client sees: ['get_product', 'units_sold', 'top_sellers', 'refund_order']
+  get_product({'product_id': 9291}) -> ok: product-9291 costs $28.81
+  units_sold({'product_id': 9291}) -> ok: 269 units sold
+  top_sellers({'limit': 3}) -> ok: product-1890 (446 sold), product-9001 (415 sold), product-3235 (414 sold)
+  get_product({'product_id': 99999}) -> ERROR: no product has id 99999. Ids run from 1 to 10000.
+  delete_everything({}) -> ERROR: no tool is called delete_everything. The tools are: get_product, units_sold, top_sellers, refund_order.
