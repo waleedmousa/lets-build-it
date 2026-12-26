@@ -1,0 +1,53 @@
+
+1. THE INNOCENT LOOP
+   the page: the latest 1,000 orders with their product names. Lines of code that mention the database: 1
+   questions the database actually got: 1,001
+   the first three: select id, product_id, qty from orders order by id desc limi... | select id, name, price, supplier_id from products ... | select id, name, price, supplier_id from products ...
+   database inside the program: 11.8 ms. Looks fine. That is the trap.
+
+2. THE TRIP
+   database is a server on the same machine:
+      the innocent loop                           : 1,001 questions,    142.5 ms
+      one JOIN                                    :     1 questions,     31.4 ms
+      two questions (orders, then their products) :     2 questions,     41.0 ms
+      the loop is 5x slower than the JOIN
+   database is 1 ms away (another server, same building):
+      the innocent loop                           : 1,001 questions,   1534.0 ms
+      one JOIN                                    :     1 questions,     35.5 ms
+      two questions (orders, then their products) :     2 questions,     45.3 ms
+      the loop is 43x slower than the JOIN
+
+3. CATCH IT
+   test page_lazy : FAILED - this page asked the database 1,001 questions. The budget is 5.
+   test page_join : passed (1 questions)
+   test page_batch: passed (2 questions)
+   the fingerprint in the log: the same question 1,000 times, only the number changes: select id, name, price, supplier_id from products where id = ?
+
+4. IT GROWS
+   add the supplier's name to each row (order.product.supplier): 3,001 questions
+   same page, product fetched once per row instead of twice:      2,001 questions
+   one question with two JOINs:                                   1 question, 1,000 rows
+      a page of     10 rows ->     11 questions
+      a page of    100 rows ->    101 questions
+      a page of  1,000 rows ->  1,001 questions
+      a page of 10,000 rows -> 10,001 questions
+
+5. BREAK THE FIX
+   one big JOIN: 100 products with their 5 images and their 20 reviews -> 10,000 rows came back (100 per product)
+   and the counts from that JOIN for product 1: 100 reviews, 100 images. The truth: 20 reviews, 5 images.
+   three questions instead (products, their images, their reviews): 100 + 500 + 2000 = 2,600 rows, every count right
+   50,000 ids in one IN list: OperationalError: too many SQL variables
+   the same 50,000 ids, 1,000 at a time: 50 questions, 10,000 products found
+
+A. N+1 TIMES A SLOW QUESTION
+   units sold for 100 products, one question each (each adds up 1,000,000 rows): 3.7 s
+   units sold for 100 products, one question with GROUP BY:                     65 ms  (57x faster)
+   add the Lab 13 index. The loop: 13.2 ms. One question: 10.6 ms. The index made the loop bearable. It is still 100 trips.
+
+B. PAGE 50,000
+   page 1 with OFFSET: 0.053 ms | page 50,000 with OFFSET 999,980: 11.5 ms | the same page with 'where id > the last one I saw': 0.034 ms (338x)
+
+C. SELECT STAR
+   1,000 products, select *        :    1,158 KB travelling, 1.50 ms
+   1,000 products, select id, name :       22 KB travelling, 0.51 ms
+   the page shows two columns. select * carried 53x more data to show them.
