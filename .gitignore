@@ -7,3 +7,5 @@ tiny.pt
 shop.db
 model.gguf
 shop16.db
+queue.db
+shipped_*.txt
